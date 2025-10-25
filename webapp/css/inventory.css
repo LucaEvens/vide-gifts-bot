@@ -1,0 +1,147 @@
+/* Inventory Specific Styles */
+.inventory-container {
+    padding: 20px;
+}
+
+.inventory-header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.inventory-stats {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+}
+
+.stat-value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+.inventory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.nft-item {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.nft-item:hover {
+    transform: translateY(-2px);
+}
+
+.nft-image {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.nft-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.nft-rarity {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.nft-value {
+    color: #e74c3c;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.exchange-btn {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 12px;
+    width: 100%;
+    transition: background 0.2s;
+}
+
+.exchange-btn:hover {
+    background: #219a52;
+}
+
+.exchange-btn:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+}
+
+.empty-inventory {
+    text-align: center;
+    padding: 40px;
+    color: white;
+    font-size: 18px;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.3s;
+}
+
+.filter-btn.active {
+    background: #3498db;
+}
+
+.rarity-common { border-left: 4px solid #95a5a6; }
+.rarity-rare { border-left: 4px solid #3498db; }
+.rarity-epic { border-left: 4px solid #9b59b6; }
+.rarity-legendary { border-left: 4px solid #f39c12; }
+.rarity-mythical { border-left: 4px solid #e74c3c; }
+
+.nav-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}

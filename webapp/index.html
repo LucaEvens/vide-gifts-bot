@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vide Gifts - Инвентарь</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📦 Мой инвентарь</h1>
+            <div class="balance">
+                💎 <span id="gemsBalance">0</span> гемов
+            </div>
+        </header>
+        
+        <div class="inventory-grid" id="inventoryGrid">
+            <!-- NFT items will be loaded here -->
+        </div>
+        
+        <div class="loading" id="loading">
+            Загрузка инвентаря...
+        </div>
+        
+        <div class="empty" id="emptyState" style="display: none;">
+            📦 Ваш инвентарь пуст
+        </div>
+    </div>
+    
+    <!-- Modal for exchange confirmation -->
+    <div id="exchangeModal" class="modal">
+        <div class="modal-content">
+            <h3>Обмен NFT</h3>
+            <p>Вы действительно хотите обменять <span id="nftName"></span> на <span id="exchangeGems"></span> гемов?</p>
+            <div class="modal-actions">
+                <button id="confirmExchange" class="btn btn-primary">✅ Обменять</button>
+                <button id="cancelExchange" class="btn btn-secondary">❌ Отмена</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
